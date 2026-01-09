@@ -1,0 +1,272 @@
+* {
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "Noto Serif", serif;
+    /* border: solid; */
+}
+
+#container {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 7%;
+}
+
+.logo {
+    width: 100px;
+}
+
+.listItem {
+    list-style: none;
+    display: inline;
+    margin: 0px 20px;
+}
+
+.links {
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+}
+
+.links:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+.homeContent {
+    margin: 13% 5% 0 8%;
+}
+
+#fullname {
+    font-size: 50px;
+    margin-bottom: 20px;
+    /* font-family: "Festive", cursive; */
+}
+
+#lname {
+    color: blueviolet;
+    /* font-family: "Festive", cursive; */
+}
+
+#download {
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.homeImages {
+    width: 45%;
+    height: 75%;
+    position: absolute;
+    right: 30px;
+    bottom: 0px;
+}
+
+.group01 {
+    height: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: bottom 2s, left 1s;
+}
+
+.homeImages:hover #shape {
+    bottom: 70px;
+}
+
+.homeImages:hover #girl {
+    left: 40%;
+}
+
+#about {
+    margin: 15% 5% 0 5%;
+}
+
+.sectionHead {
+    text-align: center;
+    margin: 0px;
+}
+
+.subHead {
+    font-size: 20px;
+    color: blueviolet;
+}
+
+.aboutBody {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    height: 80vh;
+    align-items: center;
+    gap: 20px;
+}
+
+.aboutImg {
+    width: 100%;
+}
+
+.aboutContents {
+    font-size: 20px;
+    text-align: justify;
+}
+
+.aboutInfo {
+    margin-top: 1.3rem;
+}
+
+.infoBox {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.infoText {
+    margin-left: 1rem;
+}
+
+#skills, #contact {
+    margin: 0 5%;
+}
+
+.skillContents {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+    height: 70vh;
+}
+
+.bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    position: relative;
+    margin: 0 20px;
+}
+
+.barHead,
+.barPercent {
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+
+.baseBar {
+    background-color: black;
+    height: .5rem;
+    width: 100%;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0;
+}
+
+.htmlBar {
+    background-color: blueviolet;
+    width: 89%;
+}
+
+.cssBar {
+    background-color: blueviolet;
+    width: 75%;
+}
+
+.jsBar {
+    background-color: blueviolet;
+    width: 69%;
+}
+
+.reactBar {
+    background-color: blueviolet;
+    width: 55%;
+}
+
+.iconCollection {
+    margin-top: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    /* border: solid 1px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 10px;
+}
+
+.icon:hover {
+    background-image: linear-gradient(to bottom right, white, yellow, orange, black);
+}
+
+.brand {
+    color: black;
+    font-size: 30px;
+}
+
+.icon:hover .brand {
+    color: white;
+    animation: oscillate 3s;
+}
+
+@keyframes oscillate {
+    0% {
+        transform: rotate(-30deg);
+    }
+    20% {
+        transform: rotate(30deg);
+    }
+    40% {
+        transform: rotate(-30deg);
+    }
+    60% {
+        transform: rotate(30deg);
+    }
+    80% {
+        transform: rotate(-30deg);
+    }
+    100% {
+        transform: rotate(30deg);
+    }
+
+}
+
+footer {
+    margin-top: 2%;
+}
+
+.copyright {
+    text-align: center;
+    font-weight: 600;
+}
+
+.upArrow {
+    float: right;
+    margin: -20px 15px 15px 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: blueviolet;
+    border-radius: 10px;
+}
